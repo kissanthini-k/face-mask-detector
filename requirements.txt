@@ -1,0 +1,21 @@
+# Face Mask Detector — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Deep learning framework
+tensorflow==2.21.0
+
+# Web application UI
+streamlit==1.58.0
+
+# Image processing
+opencv-python==4.13.0.92
+Pillow==12.1.1
+
+# Numerical computing
+numpy==2.4.4
+
+# Data visualization (training metrics plot)
+matplotlib==3.10.8
+
+# Dataset splitting (train/test split)
+scikit-learn==1.8.0
